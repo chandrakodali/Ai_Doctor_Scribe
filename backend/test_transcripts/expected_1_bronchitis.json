@@ -1,0 +1,50 @@
+{
+    "chief_complaint": "Cough with yellow sputum for 7 days",
+    "history_present_illness": "Patient reports 1-week history of cough, initially dry now productive with yellow sputum. Reports subjective fever (Tmax 100.5). Denies chest pain or shortness of breath.",
+    "patient_reported_symptoms": [
+        "cough",
+        "yellow sputum",
+        "fever",
+        "chest tightness"
+    ],
+    "vital_signs": [
+        {
+            "type": "temperature",
+            "value": "100.5",
+            "unit": "°F"
+        },
+        {
+            "type": "heart_rate",
+            "value": "82",
+            "unit": "bpm"
+        },
+        {
+            "type": "oxygen_saturation",
+            "value": "98",
+            "unit": "%"
+        }
+    ],
+    "physical_exam_findings": "Lung auscultation reveals rhonchi.",
+    "differential_diagnoses": [],
+    "primary_diagnosis": "Acute bronchitis",
+    "icd_codes": [],
+    "medications": [
+        {
+            "name": "azithromycin",
+            "dosage": "500mg day 1, then 250mg",
+            "frequency": "once daily",
+            "duration": "5 days total",
+            "route": "oral"
+        },
+        {
+            "name": "Robitussin",
+            "dosage": "as needed",
+            "frequency": "as needed",
+            "duration": "until symptoms resolve",
+            "route": "oral"
+        }
+    ],
+    "follow_up_instructions": "Stay hydrated. Return if not improved in 10 days or if high fever develops.",
+    "follow_up_timeframe": "10 days",
+    "referrals": []
+}

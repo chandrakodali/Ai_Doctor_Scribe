@@ -1,0 +1,11 @@
+Doctor: Good morning, what brings you in today?
+Patient: I've had this terrible cough for almost a week now. It started as a dry tickle but now I'm coughing up this yellowish stuff.
+Doctor: I see. Any fever or chills?
+Patient: Yeah, I felt hot last night. I took my temp and it was 100.5.
+Doctor: Okay. Any shortness of breath or chest pain?
+Patient: No pain, just feels tight when I cough deep.
+Doctor: Let me listen to your lungs. Breathe in... and out. Okay. I hear some rhonchi - low pitched rattling sounds. It sounds like acute bronchitis.
+Doctor: Your vitals show a heart rate of 82 and oxygen saturation is 98% which is good.
+Doctor: I'm going to prescribe Azithromycin (Z-Pak). It's 500mg on the first day, then 250mg once a day for 4 more days.
+Patient: Okay.
+Doctor: Also take some Robitussin for the cough and stay hydrated. If you're not better in 10 days or if you get high fever, come back.

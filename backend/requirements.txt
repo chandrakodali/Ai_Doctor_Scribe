@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+faster-whisper
+pyannote.audio
+openai-whisper
+langchain-openai
+langchain
+google-generativeai
+python-dotenv
+torch
+numpy
+sqlalchemy
